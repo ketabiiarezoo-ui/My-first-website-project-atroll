@@ -55,23 +55,43 @@ header .brand .brand-logo{display:block!important;width:168px!important;height:5
 .work-gallery{padding:62px 0;background:#f8f5f0;color:#172b49}.gallery-heading{text-align:center;max-width:680px;margin:0 auto 25px}.gallery-heading>span{font-size:11px;font-weight:900;letter-spacing:2px;color:#a84635}.gallery-heading h2{font-size:clamp(23px,3vw,34px);margin:8px 0;color:#172b49}.gallery-heading p{font-size:13px;color:#66717d}.portfolio-slider{max-width:880px;margin:auto}.portfolio-track{position:relative;min-height:300px}.portfolio-slide{display:none;position:relative;overflow:hidden;border-radius:20px;background:#172b49;box-shadow:0 15px 38px #172b4920}.portfolio-slide.active{display:block;animation:portfolioIn .45s ease}.portfolio-slide img{width:100%;height:clamp(230px,42vw,420px);object-fit:cover;display:block}.portfolio-caption{position:absolute;inset:auto 0 0;padding:38px 25px 20px;background:linear-gradient(transparent,#071a31e8);color:#fff}.portfolio-caption b{display:block;font-size:clamp(17px,2.4vw,24px)}.portfolio-caption span{display:block;margin-top:6px;font-size:13px;color:#e5eaf0}.portfolio-controls{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:18px}.portfolio-controls>button{width:42px;height:42px;border:0;border-radius:50%;background:#172b49;color:white;font-size:26px;cursor:pointer}.portfolio-dots{display:flex;gap:9px}.portfolio-dots button{width:9px;height:9px;border:0;border-radius:50%;background:#c9c4bd;padding:0;cursor:pointer}.portfolio-dots button.active{width:26px;border-radius:9px;background:#a84635}@keyframes portfolioIn{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:none}}
 @media(max-width:720px){.work-gallery{padding:42px 0}.portfolio-track{min-height:220px}.portfolio-slide img{height:250px}.portfolio-caption{padding:32px 16px 15px}.portfolio-caption span{font-size:11px}}
 </style><style>
-/* ATROLL visual system: brick red, green and white */
-:root{--brick:#9b3f2d;--brick-dark:#713022;--green:#246b50;--green-light:#e9f2ed;--cream:#fff;--ink:#26352e;--muted:#66736c;--line:#e3ebe5;--white:#fff;--shadow:0 16px 42px #173b2b14}
-body{background:#fff;color:#26352e}
-.topbar,.project{background:#246b50!important}
-.brand-badge{width:78px;height:78px;flex:0 0 78px;border-radius:50%;background:#fff;border:2px solid #9b3f2d;display:grid;place-items:center;overflow:hidden;box-shadow:0 5px 16px #172b4918}
+/* ATROLL brand palette: سبز + سرمه‌ای + آجری */
+:root{
+ --brick:#9b3f2d;--brick-dark:#713022;
+ --green:#246b50;--green-light:#e9f2ed;
+ --navy:#172b49;--navy-soft:#263d55;
+ --cream:#fff;--ink:#172b49;--muted:#66717d;--line:#e3e8ef;--white:#fff;
+ --shadow:0 16px 42px #172b4914
+}
+body{background:#fff;color:var(--navy)}
+h1,h2,h3,h4,.nav a,.section-head h2,.section-kicker{color:var(--navy)}
+.topbar{background:var(--navy)!important;color:#fff}
+.topbar a{color:#fff}
+.head{background:#fff;height:88px}
+.nav a:hover,.client-chip.bank,.trust-item b{color:var(--green)}
+.hero{background:linear-gradient(112deg,#fff 0%,var(--green-light) 100%)}
+.services,.client-strip,.areas,.faq{background:#fff}
+.eyebrow,.trust-icon,.service:nth-child(2) .service-icon{background:var(--green-light);color:var(--green)}
+.eyebrow:before{background:var(--brick)}
+.service-icon{background:#fbf2ef;color:var(--brick)}
+.project{background:var(--green)!important;color:#fff}
+.project h2,.project h3,.project p,.project .section-kicker,.project-list b{color:#fff}
+.contact{background:var(--navy)!important;color:#fff}
+.contact h2,.contact h3,.contact p,.contact .section-kicker{color:#fff}
+.contact-panel{background:#fff;color:var(--navy);border-top:5px solid var(--brick)}
+.contact-panel h2,.contact-panel p{color:var(--navy)}
+.head-cta,.btn-primary,.slide-btn.primary,.mobile-bar a:first-child{background:var(--brick)!important;color:#fff}
+.head-cta:hover,.btn-primary:hover,.slide-btn.primary:hover{background:var(--brick-dark)!important}
+.slide-kicker,.slide-proof,.slide-copy h1,.slide-copy h2{color:var(--navy)}
+.slide-copy em{color:var(--green)}
+.slide-btn.secondary{border-color:var(--navy);color:var(--navy)}
+.client-chip{border-color:var(--line);background:#fff}
+.step-num,.product-tag{background:var(--green);color:#fff}
+footer{background:var(--navy)!important;color:#fff}
+footer h3,footer a,footer p,.footer-brand{color:#fff}
+.brand-badge{width:78px;height:78px;flex:0 0 78px;border-radius:50%;background:#fff;border:2px solid var(--brick);display:grid;place-items:center;overflow:hidden;box-shadow:0 5px 16px #172b4918}
 .brand-logo{width:68px;height:68px;max-height:68px;object-fit:contain;border:0;border-radius:0;padding:3px;background:#fff}
-.head{height:88px}
-.hero,.services,.client-chip,.project-visual{background-color:#fff}
-.hero{background:linear-gradient(112deg,#fff 0%,#f5faf6 100%)}
-.eyebrow,.trust-icon,.service:nth-child(2) .service-icon{background:#e9f2ed;color:#246b50}
-.eyebrow:before{background:#9b3f2d}
-.service-icon{background:#fbf2ef;color:#9b3f2d}
-.project{background:#246b50!important}
-.client-chip.bank,.trust-item b,.nav a:hover{color:#246b50}
-.head-cta,.btn-primary{background:#9b3f2d}
-.head-cta:hover,.btn-primary:hover{background:#713022}
-a:focus-visible,button:focus-visible{outline:3px solid #9b3f2d;outline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
 @media(max-width:720px){.head{height:auto;min-height:78px}.brand-badge{width:64px;height:64px;flex-basis:64px}.brand-logo{width:56px;height:56px}}
 </style></head>
 <body>

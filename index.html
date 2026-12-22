@@ -187,7 +187,92 @@ footer,.footer{background:#edf4ef!important;color:#233b56!important;border-top:3
 .footer a,footer a{color:#233b56!important}
 .copyright{border-color:#a34a3555!important}
 @media(max-width:700px){.brand-badge{width:70px!important;height:70px!important;min-width:70px!important;padding:5px!important}.brand-logo{width:100%!important;height:100%!important}}
-</style></head>
+
+/* ATROLL premium visual and conversion layer */
+:root{--brick:#a6402e;--brick-dark:#7e2e22;--green:#173b35;--green-light:#eaf2ed;--ink:#1c2b29;--muted:#65736f;--line:#e3eae6;--cream:#f7f8f5;--shadow:0 18px 48px rgba(23,59,53,.10)}
+body{color:var(--ink);background:#fff;font-family:'Vazirmatn',Tahoma,sans-serif;letter-spacing:-.12px}
+.topbar{background:#173b35!important;color:#f5faf7!important;padding:9px 0;font-size:12px}
+.topbar a{color:#fff!important;font-weight:800}
+header{background:rgba(255,255,255,.94)!important;box-shadow:0 8px 28px rgba(23,59,53,.06);border-bottom:1px solid #e5ece8}
+.head{min-height:78px;height:auto;padding:9px 0}
+.nav{gap:clamp(9px,1.4vw,20px);font-size:12px}
+.nav a{transition:color .2s ease}
+.head-cta,.btn-primary{border-radius:12px;box-shadow:0 8px 18px rgba(166,64,46,.18);padding:12px 18px}
+.hero-slider{background:radial-gradient(circle at 15% 15%,#f4e6dc 0,transparent 38%),linear-gradient(120deg,#f7f8f4 0%,#edf4ef 52%,#f8eee8 100%)}
+.hero-slide{min-height:500px}
+.slide-grid{min-height:500px;gap:clamp(24px,5vw,70px)}
+.slide-copy{max-width:650px}
+.slide-copy h1,.slide-copy h2{letter-spacing:-1.1px;text-wrap:balance}
+.slide-copy p{max-width:570px;font-size:15px;line-height:2.15;color:#53615d}
+.slide-kicker{border:1px solid #d5e2da;background:#fff9;padding:7px 13px;border-radius:30px}
+.slide-btn{border-radius:12px;padding:13px 20px}
+.slide-btn.primary{box-shadow:0 10px 22px #963d2d25}
+.founder-photo img{border:8px solid #fff;box-shadow:0 25px 65px #173b3528;border-radius:28px}
+.photo-caption{border-radius:10px!important;box-shadow:var(--shadow)}
+.slider-controls{padding-bottom:22px}
+.work-gallery{background:#fff!important;padding-top:58px;padding-bottom:54px}
+.gallery-heading h2,.section-head h2,.client-head h2{letter-spacing:-.6px}
+.portfolio-slider{border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.portfolio-slide img{object-fit:cover}
+.trust{background:#fff;border-bottom:1px solid var(--line)}
+.trust-item{padding:22px 14px}
+.trust-icon{background:#e8f1eb;color:var(--green);border-radius:14px}
+section{scroll-margin-top:95px}
+.services,.products,.areas,.faq,.contact{padding:76px 0!important}
+.section-head{margin-bottom:32px}
+.section-kicker{font-size:12px;letter-spacing:.2px}
+.service-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.service,.product,.area,.faq details{border-radius:20px!important;box-shadow:0 8px 28px rgba(23,59,53,.055)!important;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important}
+.service:hover,.product:hover,.area:hover{transform:translateY(-5px);box-shadow:var(--shadow)!important;border-color:#c7d8ce!important}
+.service{padding:25px!important}
+.service-icon{border-radius:16px!important}
+.service h3,.product-info h3,.area h3{color:#203b34}
+.product-grid{gap:18px}
+.product{overflow:hidden}
+.product-art{background:linear-gradient(145deg,#f7eee8,#eaf2ed)!important}
+.product-info{padding:18px}
+.product-info a{display:inline-block;margin-top:12px;font-weight:800;color:var(--brick)}
+.client-strip{padding:52px 0!important}
+.client-chip{border-radius:16px!important;box-shadow:0 5px 18px #173b3509}
+.project{padding:75px 0!important}
+.project-copy h2{font-size:clamp(25px,3vw,36px);line-height:1.65}
+.project-list div{border-radius:13px!important;padding:14px 16px!important}
+.project-visual{border-radius:26px;box-shadow:var(--shadow)}
+.area-grid{gap:18px}
+.area{padding:24px!important}
+.steps{gap:14px}
+.step{border:1px solid var(--line);border-radius:18px;padding:20px;background:#fff;box-shadow:0 8px 25px #173b3508}
+.step-num{background:var(--green)!important;color:#fff!important;border-radius:12px}
+.faq-list{display:grid;gap:11px}
+.faq details{padding:18px 21px!important}
+.faq summary{font-weight:800;color:#203b34;cursor:pointer}
+.faq details[open]{border-color:#b9d0c1!important;background:#f5faf6!important}
+.contact{background:linear-gradient(130deg,#f5f8f5,#f8eee8)!important}
+.contact-panel{border-radius:24px!important;padding:30px!important;box-shadow:0 20px 55px #173b3518!important}
+.contact-panel .phone{display:block;border-radius:12px;background:#fff;padding:12px 16px;margin:10px 0;font-size:19px;font-weight:900;color:var(--green);border:1px solid #dce8df}
+footer{padding:38px 0 22px!important}
+.footer-grid{gap:30px}
+.footer-brand{font-size:23px;font-weight:900;color:var(--brick)}
+footer a{display:block;margin:7px 0}
+.mobile-bar{box-shadow:0 -8px 24px #173b3517!important}
+.mobile-bar a{border-radius:10px!important}
+:focus-visible{outline:3px solid #d58b57;outline-offset:3px}
+@media(max-width:900px){.nav{gap:10px;font-size:11px}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.head{gap:8px}.nav{overflow-x:auto;white-space:nowrap;max-width:100%;padding:8px 0}.head-cta{padding:9px 11px;font-size:11px}.hero-slide,.slide-grid{min-height:unset}.slide-grid{padding:44px 0 35px}.slide-copy h1{font-size:32px}.slide-copy p{font-size:14px}.founder-photo img{max-height:300px;width:auto}.services,.products,.areas,.faq,.contact{padding:52px 0!important}.service-grid{grid-template-columns:1fr}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product-art{height:125px}.product-info{padding:12px}.product-info h3{font-size:12px}.product-info p{font-size:10px}.trust-grid{grid-template-columns:repeat(2,1fr)}.trust-item{border-bottom:1px solid var(--line)}.project-grid{gap:25px}.contact-panel{padding:22px!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"HomeAndConstructionBusiness","@id":"https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/#business","name":"آترول | ATROLL","alternateName":["کرکره برقی آترول","آترول تاجیک"],"url":"https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/","image":"https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/assets/atroll-logo.webp","description":"نصب کرکره برقی در تهران و چیتگر؛ نصب و تعمیر کرکره برقی در اسلامشهر؛ فروش موتور، تیغه، ریموت و قطعات با ارسال به سراسر ایران.","telephone":["+989121487861","+989126961504"],"address":{"@type":"PostalAddress","streetAddress":"خیابان شهباز، سرنوری، قبل از دارالقرآن، جنب تیپاکس","addressLocality":"اسلامشهر","addressRegion":"تهران","addressCountry":"IR"},"areaServed":[{"@type":"City","name":"تهران"},{"@type":"Place","name":"چیتگر و منطقه ۲۲ تهران"},{"@type":"City","name":"اسلامشهر"}],"sameAs":["https://www.instagram.com/atrol.tajik7/"],"knowsAbout":["نصب کرکره برقی","تعمیر کرکره برقی","موتور ساید و توبولار","تیغه آلومینیومی و پانچ‌دار","ریموت و رسیور کرکره برقی","سایبان برقی","شیشه سکوریت"]},
+{"@type":"Person","@id":"https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/about-mohammad-hossein-tajik.html#person","name":"محمدحسین تاجیک","jobTitle":"مدیر اجرایی مجموعه آترول","worksFor":{"@id":"https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/#business"},"url":"https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/about-mohammad-hossein-tajik.html"},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"قیمت نصب کرکره برقی چگونه محاسبه می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"قیمت به ابعاد دهانه، نوع و وزن تیغه، مدل موتور، متعلقات و شرایط نصب بستگی دارد."}},
+{"@type":"Question","name":"برای مغازه موتور ساید بهتر است یا توبولار؟","acceptedAnswer":{"@type":"Answer","text":"انتخاب موتور به ابعاد و وزن کرکره و تعداد دفعات استفاده بستگی دارد."}},
+{"@type":"Question","name":"آیا تجهیزات کرکره برقی به شهرستان ارسال می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"برای استعلام موجودی، هزینه ارسال و هماهنگی بسته‌بندی قطعات با آترول تماس بگیرید."}},
+{"@type":"Question","name":"آیا در تهران خدمات تعمیر هم ارائه می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"محدوده اعلام‌شده آترول برای تهران و چیتگر خدمات نصب و اجراست؛ خدمات نصب و تعمیر در اسلامشهر ارائه می‌شود."}}
+]}]}
+</script>
+</head>
 <body>
 <div class="topbar"><div class="wrap"><span>فروش تجهیزات و اجرای تخصصی کرکره برقی</span><span>مشاوره و استعلام قیمت: <a href="tel:09121487861">۰۹۱۲۱۴۸۷۸۶۱</a></span></div></div>
 <header><div class="wrap head">
@@ -205,7 +290,7 @@ footer,.footer{background:#edf4ef!important;color:#233b56!important;border-top:3
 </div></article>
 <article class="hero-slide shutter-slide" aria-hidden="true"><div class="wrap slide-grid"><div class="slide-copy"><span class="slide-kicker">نصب و اجرای پروژه</span><h2>برای ورودی کسب‌وکارتان،<br><em>انتخاب درست را از ابتدا انجام دهید.</em></h2><p>نصب کرکره برقی مغازه، پارکینگ و مجتمع‌های تجاری؛ با بررسی ابعاد دهانه، نوع کاربری و میزان تردد پیش از پیشنهاد تجهیزات.</p><div class="slide-actions"><a class="slide-btn primary" href="tel:09121487861">درخواست مشاوره نصب</a><a class="slide-btn secondary" href="areas-tehran.html">مناطق نصب در تهران</a></div><div class="slide-proof">تهران و چیتگر · خدمات نصب</div></div><div class="shutter-visual"><div class="shutter-top">ATROLL · ROLLER SHUTTER</div><div class="shutter-door"></div><span>اجرای متناسب با فضای شما</span></div></div></article>
 <article class="hero-slide parts-slide" aria-hidden="true"><div class="wrap slide-grid"><div class="slide-copy"><span class="slide-kicker">فروش و تأمین تجهیزات</span><h2>قطعات موردنیاز کرکره برقی،<br><em>با مشاوره انتخاب و ارسال</em></h2><p>موتور ساید و توبولار، ریموت، رسیور، تیغه، اندکپ، پلیت و متعلقات؛ برای استعلام موجودی و قیمت روز تماس بگیرید.</p><div class="slide-actions"><a class="slide-btn primary" href="tel:09121487861">استعلام قیمت تجهیزات</a><a class="slide-btn secondary" href="roller-shutter-parts.html">مشاهده قطعات</a></div><div class="slide-proof">فروش تجهیزات با امکان ارسال به سراسر ایران</div></div><div class="parts-art"><div class="part-circle">⚙<small>موتور</small></div><div class="part-circle">▤<small>تیغه</small></div><div class="part-circle">⌁<small>ریموت و رسیور</small></div><div class="part-circle">◉<small>قطعات جانبی</small></div></div></div></article>
-<article class="hero-slide projects-slide" aria-hidden="true"><div class="wrap slide-grid"><div class="slide-copy"><span class="slide-kicker">تجربه در پروژه‌های اجرایی</span><h2>پشت هر اجرای خوب،<br><em>برنامه‌ریزی و انتخاب فنی است.</em></h2><p>آترول تجربه اجرای پروژه در مجموعه‌هایی از جمله ایران‌مال، هتل اسپیناس، شیرین‌عسل و پروژه‌های بانکی و فروشگاهی را در کارنامه خود دارد.</p><div class="slide-actions"><a class="slide-btn primary" href="#about">درباره رویکرد آترول</a><a class="slide-btn secondary" href="tel:09121487861">گفت‌وگو با آترول</a></div><div class="slide-proof">پیشنهاد فنی متناسب با شرایط هر پروژه</div></div><div class="project-badges"><div>IRAN MALL<small>ایران‌مال</small></div><div>ESPINAS<small>هتل اسپیناس</small></div><div>شیرین‌عسل<small>مجموعه شیرین‌عسل</small></div><div>بانک سپه<small>پروژه‌های بانکی</small></div></div></div></article>
+<article class="hero-slide projects-slide" aria-hidden="true"><div class="wrap slide-grid"><div class="slide-copy"><span class="slide-kicker">تجربه در پروژه‌های اجرایی</span><h2>پشت هر اجرای خوب،<br><em>برنامه‌ریزی و انتخاب فنی است.</em></h2><p>آترول سوابق اعلام‌شده مجموعه شامل پروژه‌هایی در ایران‌مال (از جمله سالن G5)، هتل اسپیناس، بانک‌ها، داروخانه‌ها و مجموعه‌های تجاری است.</p><div class="slide-actions"><a class="slide-btn primary" href="#about">درباره رویکرد آترول</a><a class="slide-btn secondary" href="tel:09121487861">گفت‌وگو با آترول</a></div><div class="slide-proof">پیشنهاد فنی متناسب با شرایط هر پروژه</div></div><div class="project-badges"><div>IRAN MALL<small>ایران‌مال</small></div><div>ESPINAS<small>هتل اسپیناس</small></div><div>شیرین‌عسل<small>مجموعه شیرین‌عسل</small></div><div>بانک سپه<small>پروژه‌های بانکی</small></div></div></div></article>
 </div>
 <div class="slider-controls wrap"><div class="slider-dots" role="group" aria-label="انتخاب اسلاید"><button class="active" aria-label="اسلاید ۱" aria-current="true"></button><button aria-label="اسلاید ۲"></button><button aria-label="اسلاید ۳"></button><button aria-label="اسلاید ۴"></button></div><div class="slider-arrows"><button class="slide-prev" aria-label="اسلاید قبلی">‹</button><button class="slide-next" aria-label="اسلاید بعدی">›</button></div><span class="slider-counter">۰۱ / ۰۴</span></div>
 </section>
@@ -241,7 +326,7 @@ footer,.footer{background:#edf4ef!important;color:#233b56!important;border-top:3
 <article class="product"><div class="product-art"><span class="product-tag">کنترل</span><svg viewBox="0 0 180 110" fill="none" aria-hidden="true"><rect x="65" y="8" width="50" height="94" rx="13" fill="#383b3c"/><rect x="71" y="15" width="38" height="80" rx="9" fill="#eee9e2"/><circle cx="90" cy="39" r="10" fill="#246b50"/><circle cx="90" cy="68" r="10" fill="#9b3f2d"/><path d="M85 39h10M90 34v10M85 68h10" stroke="#fff" stroke-width="2"/></svg></div><div class="product-info"><h3>ریموت و رسیور</h3><p>تجهیزات فرمان و کنترل برای مدیریت باز و بسته شدن کرکره.</p><a href="tel:09121487861">استعلام سازگاری و قیمت ←</a></div></article>
 <article class="product"><div class="product-art"><span class="product-tag">قطعات جانبی</span><svg viewBox="0 0 180 110" fill="none" aria-hidden="true"><circle cx="55" cy="54" r="31" stroke="#9b3f2d" stroke-width="10"/><circle cx="55" cy="54" r="12" stroke="#246b50" stroke-width="5"/><path d="M103 25h45v58h-45z" fill="#d2c8bc" stroke="#77736d" stroke-width="4"/><circle cx="125" cy="54" r="12" fill="#9b3f2d"/></svg></div><div class="product-info"><h3>اندکپ، پلیت و متعلقات</h3><p>قطعات جانبی و مصرفی موردنیاز نصب، نگهداری و تعمیر کرکره.</p><a href="tel:09121487861">استعلام قطعات ←</a></div></article>
 </div></div></section>
-<section class="client-strip" aria-label="مجموعه‌های دارای سابقه اجرای پروژه"><div class="wrap"><div class="client-head"><span class="section-kicker">اعتماد حاصل از تجربه</span><h2>پروژه‌های اجرایی آترول در مجموعه‌های معتبر</h2><p>بخشی از مجموعه‌ها و برندهایی که تجربه همکاری و اجرای پروژه در آن‌ها داشته‌ایم</p></div><div class="client-window"><div class="client-track"><div class="client-chip mall"><span>IRAN MALL<small>ایران‌مال</small></span></div><div class="client-chip"><span>ESPINAS<small>هتل اسپیناس</small></span></div><div class="client-chip"><span>شیرین‌عسل<small>مجموعه شیرین‌عسل</small></span></div><div class="client-chip bank"><span>بانک سپه<small>پروژه‌های بانکی</small></span></div><div class="client-chip bank"><span>مجموعه بانک‌ها<small>پروژه‌های سازمانی</small></span></div><div class="client-chip"><span>JAMBO<small>فروشگاه جامبو</small></span></div><div class="client-chip"><span>فروشگاه‌ها و مجتمع‌ها<small>پروژه‌های تجاری</small></span></div><div class="client-chip mall"><span>IRAN MALL<small>ایران‌مال</small></span></div><div class="client-chip"><span>ESPINAS<small>هتل اسپیناس</small></span></div><div class="client-chip"><span>شیرین‌عسل<small>مجموعه شیرین‌عسل</small></span></div><div class="client-chip bank"><span>بانک سپه<small>پروژه‌های بانکی</small></span></div><div class="client-chip bank"><span>مجموعه بانک‌ها<small>پروژه‌های سازمانی</small></span></div><div class="client-chip"><span>JAMBO<small>فروشگاه جامبو</small></span></div><div class="client-chip"><span>فروشگاه‌ها و مجتمع‌ها<small>پروژه‌های تجاری</small></span></div></div></div><p class="client-note">برای نمایش لوگوی رسمی هر مجموعه، از فایل لوگوی تأییدشده همان مجموعه استفاده می‌کنیم.</p></div></section>
+<section class="client-strip" aria-label="مجموعه‌های دارای سابقه اجرای پروژه"><div class="wrap"><div class="client-head"><span class="section-kicker">اعتماد حاصل از تجربه</span><h2>پروژه‌های اجرایی آترول در مجموعه‌های معتبر</h2><p>بخشی از مجموعه‌ها و برندهایی که تجربه همکاری و اجرای پروژه در آن‌ها داشته‌ایم</p></div><div class="client-window"><div class="client-track"><div class="client-chip mall"><span>IRAN MALL<small>ایران‌مال</small></span></div><div class="client-chip"><span>ESPINAS<small>هتل اسپیناس</small></span></div><div class="client-chip"><span>سالن G5<small>ایران‌مال</small></span></div><div class="client-chip bank"><span>بانک سپه<small>پروژه‌های بانکی</small></span></div><div class="client-chip bank"><span>مجموعه بانک‌ها<small>پروژه‌های سازمانی</small></span></div><div class="client-chip"><span>JAMBO<small>فروشگاه جامبو</small></span></div><div class="client-chip"><span>فروشگاه‌ها و مجتمع‌ها<small>پروژه‌های تجاری</small></span></div><div class="client-chip mall"><span>IRAN MALL<small>ایران‌مال</small></span></div><div class="client-chip"><span>ESPINAS<small>هتل اسپیناس</small></span></div><div class="client-chip"><span>سالن G5<small>ایران‌مال</small></span></div><div class="client-chip bank"><span>بانک سپه<small>پروژه‌های بانکی</small></span></div><div class="client-chip bank"><span>مجموعه بانک‌ها<small>پروژه‌های سازمانی</small></span></div><div class="client-chip"><span>JAMBO<small>فروشگاه جامبو</small></span></div><div class="client-chip"><span>فروشگاه‌ها و مجتمع‌ها<small>پروژه‌های تجاری</small></span></div></div></div><p class="client-note">نام مجموعه‌ها صرفاً بیانگر سوابق اعلام‌شده از سوی آترول است؛ نمایش لوگو یا جزئیات پروژه منوط به مجوز و مستندات مربوط است.</p></div></section>
 <section class="project" id="about"><div class="wrap project-grid">
 <div class="project-copy"><span class="section-kicker">چرا آترول؟</span><h2>خرید و اجرای مطمئن با انتخاب فنی درست</h2><p>در کرکره برقی، انتخاب موتور یا تیغه بدون توجه به ابعاد دهانه، وزن سازه و میزان تردد می‌تواند هزینه‌های اضافی ایجاد کند. رویکرد آترول این است که پیش از پیشنهاد محصول یا اجرا، نیاز پروژه بررسی شود تا انتخاب نهایی کاربردی و متناسب باشد.</p><div class="project-list"><div><b>مشاوره پیش از سفارش</b>بررسی نیاز و شرایط محل</div><div><b>انتخاب متناسب تجهیزات</b>توجه به وزن و نوع کاربری</div><div><b>پوشش خدمات مشخص</b>تهران، چیتگر و اسلامشهر</div><div><b>تأمین بین‌شهری</b>ارسال تجهیزات به سراسر ایران</div></div></div>
 <div class="project-visual"><span>آترول | همراه پروژه از انتخاب تا اجرا</span></div>
@@ -267,7 +352,7 @@ footer,.footer{background:#edf4ef!important;color:#233b56!important;border-top:3
 <div class="contact-panel"><h2>تماس مستقیم</h2><p>برای هماهنگی پروژه، دریافت مشاوره و استعلام موجودی و قیمت روز.</p><a class="phone" href="tel:09121487861">۰۹۱۲۱۴۸۷۸۶۱</a><a class="phone" href="tel:09126961504">۰۹۱۲۶۹۶۱۵۰۴</a><div class="contact-note">پاسخ‌گویی تلفنی برای هماهنگی خدمات و سفارش تجهیزات</div></div>
 </div></section>
 </main>
-<footer><div class="wrap"><div class="footer-grid"><div><div class="footer-brand">آترول | ATROLL</div><p>فروش تجهیزات و اجرای کرکره برقی، سایبان برقی و شیشه سکوریت؛ مشاوره برای انتخاب متناسب با نیاز پروژه.</p></div><div><h3>دسترسی سریع</h3><a href="#services">خدمات آترول</a><a href="#products">فروش قطعات</a><a href="#areas">محدوده خدمات</a><a href="areas-tehran.html">مناطق نصب در تهران</a><a href="#faq">سؤالات متداول</a></div><div><h3>صفحات تخصصی</h3><a href="price-roller-shutter.html">قیمت کرکره برقی</a><a href="roller-shutter-parts.html">قطعات کرکره برقی</a><a href="installation-repair.html">نصب و تعمیر</a><a href="about-mohammad-hossein-tajik.html">معرفی محمدحسین تاجیک و آترول</a></div></div><div class="copyright">© تمامی حقوق این وب‌سایت متعلق به آترول است.</div></div></footer>
+<footer><div class="wrap"><div class="footer-grid"><div><div class="footer-brand">آترول | ATROLL</div><p>فروش تجهیزات و اجرای کرکره برقی، سایبان برقی و شیشه سکوریت؛ مشاوره برای انتخاب متناسب با نیاز پروژه.</p></div><div><h3>دسترسی سریع</h3><a href="#services">خدمات آترول</a><a href="#products">فروش قطعات</a><a href="#areas">محدوده خدمات</a><a href="areas-tehran.html">مناطق نصب در تهران</a><a href="#faq">سؤالات متداول</a></div><div><h3>صفحات تخصصی</h3><a href="price-roller-shutter.html">قیمت کرکره برقی</a><a href="roller-shutter-parts.html">قطعات کرکره برقی</a><a href="installation-repair.html">نصب و تعمیر</a><a href="about-mohammad-hossein-tajik.html">معرفی محمدحسین تاجیک و آترول</a></div></div><div class="copyright">نشانی مجموعه: اسلامشهر، سرنوری، خیابان شهباز، قبل از دارالقرآن، جنب تیپاکس<br>© تمامی حقوق این وب‌سایت متعلق به آترول است.</div></div></footer>
 <div class="mobile-bar"><a href="tel:09121487861">تماس و سفارش</a><a href="#products">مشاهده تجهیزات</a></div>
 <script>
 (()=>{const root=document.querySelector('.hero-slider');if(!root)return;const slides=[...root.querySelectorAll('.hero-slide')],dots=[...root.querySelectorAll('.slider-dots button')],counter=root.querySelector('.slider-counter');let index=0,timer;const fa=['۰۱','۰۲','۰۳','۰۴'];function show(n){index=(n+slides.length)%slides.length;slides.forEach((s,i)=>{s.classList.toggle('active',i===index);s.setAttribute('aria-hidden',i===index?'false':'true')});dots.forEach((d,i)=>{d.classList.toggle('active',i===index);if(i===index)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});if(counter)counter.textContent=fa[index]+' / ۰۴'}function reset(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(index+1),6500)}dots.forEach((d,i)=>d.addEventListener('click',()=>{show(i);reset()}));root.querySelector('.slide-prev').addEventListener('click',()=>{show(index-1);reset()});root.querySelector('.slide-next').addEventListener('click',()=>{show(index+1);reset()});root.addEventListener('mouseenter',()=>clearInterval(timer));root.addEventListener('mouseleave',reset);root.addEventListener('focusin',()=>clearInterval(timer));root.addEventListener('focusout',reset);show(0);reset()})();

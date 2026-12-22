@@ -1,15 +1,12 @@
 User-agent: *
 Allow: /
 
-# Allow OpenAI search crawler to discover public ATROLL pages
+# Allow OpenAI search crawler to discover public ATROLL pages in ChatGPT Search
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/sitemap.xml
-
-# Allow OpenAI web search and user-requested page access
+# Do not allow GPTBot to crawl site content for model training
 User-agent: GPTBot
-Allow: /
+Disallow: /
 
-User-agent: ChatGPT-User
-Allow: /
+Sitemap: https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/sitemap.xml

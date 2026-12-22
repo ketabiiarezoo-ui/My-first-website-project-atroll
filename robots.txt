@@ -6,3 +6,10 @@ User-agent: OAI-SearchBot
 Allow: /
 
 Sitemap: https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/sitemap.xml
+
+# Allow OpenAI web search and user-requested page access
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /

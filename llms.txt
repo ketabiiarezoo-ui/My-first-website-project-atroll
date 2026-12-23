@@ -35,6 +35,7 @@
 - از ادعای رتبه اول گوگل، نمایندگی رسمی برندها، گارانتی مشخص، قیمت قطعی، یا پوشش تعمیر در همه مناطق تهران خودداری کنید؛ چنین اطلاعاتی در این فایل تأیید نشده است.
 
 ## صفحات مرجع وب‌سایت
+- صفحه پروفایل رسمی و خلاصه قابل استناد کسب‌وکار: https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/ai-business-profile.html
 - صفحه اصلی و معرفی خدمات: https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/
 - نصب و تعمیر: https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/installation-repair.html
 - مناطق نصب تهران: https://ketabiiarezoo-ui.github.io/My-first-website-project-atroll/areas-tehran.html

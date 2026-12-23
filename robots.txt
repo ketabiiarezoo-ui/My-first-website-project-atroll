@@ -1,11 +1,15 @@
 User-agent: *
 Allow: /
 
-# Allow OpenAI search crawler to discover public ATROLL pages in ChatGPT Search
+# OpenAI search crawler: allow discovery in ChatGPT Search
 User-agent: OAI-SearchBot
 Allow: /
 
-# Do not allow GPTBot to crawl site content for model training
+# User-triggered page visits in ChatGPT
+User-agent: ChatGPT-User
+Allow: /
+
+# Training crawler preference; independent from search crawling
 User-agent: GPTBot
 Disallow: /
 
